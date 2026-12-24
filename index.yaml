@@ -1,0 +1,24 @@
+apiVersion: v1
+entries:
+  artifact-keeper:
+  - apiVersion: v2
+    appVersion: 1.13.0
+    created: "2026-12-24T22:25:15.284241505Z"
+    description: Enterprise artifact registry supporting 45+ package formats
+    digest: b50ba74ea4cef074431440ad439fbdde59cfcd051f89d2d9c7b535aa15ee33fa
+    home: https://artifactkeeper.com
+    keywords:
+    - artifact-registry
+    - package-manager
+    - devops
+    - security-scanning
+    maintainers:
+    - name: brandonrc
+    name: artifact-keeper
+    sources:
+    - https://github.com/artifact-keeper/artifact-keeper
+    type: application
+    urls:
+    - https://github.com/imanlotfimahyari/artifact-keeper-iac/releases/download/artifact-keeper-1.9.55/artifact-keeper-1.9.55.tgz
+    version: 1.9.55
+generated: "2026-12-24T22:25:15.284247455Z"
